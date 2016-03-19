@@ -8,7 +8,7 @@ Welcome to the biodiverse wiki!
 1. Import downloaded image using
  * https://blogs.oracle.com/oswald/entry/importing_a_vdi_in_virtualbox
 1. run the following commands
-
-`sudo apt-get update
+```
+sudo apt-get update
 sudo apt-get install git
-`
+```
