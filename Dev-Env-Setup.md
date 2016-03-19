@@ -10,4 +10,5 @@ Welcome to the biodiverse wiki!
 1. run the following commands
 
 `sudo apt-get update
-`sudo apt-get install git
+sudo apt-get install git
+`
